@@ -1,0 +1,351 @@
+/* Reset básico para que los navegadores no agreguen estilos por defecto */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 1. CORRECCIÓN DE FONDO: Gris claro para el fondo TOTAL */
+html { 
+    background-color: #f0f2f5; 
+}
+
+/* 2. CORRECCIÓN DE FONDO: Blanco para el contenido principal */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff; 
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- Top Bar (Franja superior negra) --- */
+.top-bar {
+    background-color: #000;
+    color: #fff;
+    padding: 5px 0;
+    font-size: 0.8em;
+    text-align: right;
+}
+
+.top-bar-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.top-bar-content span {
+    margin-left: 15px;
+}
+
+.top-bar-content .highlight {
+    color: #e0e0e0;
+    font-weight: bold;
+}
+
+/* --- Main Header (Logo y Búsqueda) --- */
+.main-header {
+    background-color: #0c4d9a; 
+    color: #fff;
+    padding: 10px 20px;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    display: flex; 
+    align-items: center;
+    justify-content: flex-start; 
+}
+
+.menu-icon {
+    font-size: 1.8em; 
+    color: #fff;
+    margin-right: 10px;
+    cursor: pointer;
+    text-decoration: none; 
+}
+
+.header-text {
+    font-size: 1.5em; 
+    font-weight: bold;
+    color: #fff;
+    margin-right: 30px; 
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+}
+
+.logo img {
+    height: 60px;
+    width: auto;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: #fff; 
+    border-radius: 5px;
+    padding: 0; 
+    border: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.search-box input {
+    border: none;
+    padding: 15px 10px; 
+    outline: none; 
+    font-size: 1em;
+    width: 300px; 
+    padding-right: 35px;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="%23888" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zM9.5 14C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+}
+
+.search-box button {
+    display: none; 
+}
+
+/* 3. CORRECCIÓN DE ANCHO Y MARGEN DEL CONTENEDOR PRINCIPAL */
+.container {
+    max-width: 1000px; /* Ancho central más estrecho */
+    margin: 0 auto; /* Quita el margen superior */
+    padding: 0 20px;
+}
+
+/* --- Sección de Verificar --- */
+.verify-section {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    /* 4. CORRECCIÓN DE ESPACIADO: Más espacio debajo de la tarjeta */
+    margin-bottom: 50px; 
+}
+
+.verify-section h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.underline-tabs {
+    border-bottom: 2px solid #ccc;
+    margin-bottom: 30px;
+    position: relative;
+    height: 5px;
+}
+
+.underline-tabs .active-tab {
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 150px;
+    height: 2px;
+    background-color: #0c4d9a;
+}
+
+
+.verify-section h2 {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* --- Carnet Card --- */
+.carnet-card {
+    display: flex;
+    align-items: flex-start;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.carnet-image {
+    flex-shrink: 0;
+    margin-right: 20px;
+}
+
+.carnet-image img {
+    width: 120px;
+    height: 150px;
+    object-fit: cover;
+    border: 1px solid #eee;
+    border-radius: 4px;
+}
+
+.carnet-details p {
+    margin-bottom: 5px;
+    font-size: 0.95em;
+    color: #555;
+}
+
+.carnet-details strong {
+    color: #333;
+}
+
+/* Asegura el color verde para VÁLIDO */
+.carnet-details .status-green {
+    color: #008000; 
+    font-weight: bold;
+}
+
+/* Estilo para VENCIDO (por si acaso se usa) */
+.carnet-details .status-red {
+    color: #ff0000;
+    font-weight: bold;
+}
+
+
+/* ####################################################### */
+/* SECCIÓN AZUL PRINCIPAL (CONTACTO, SERVICIOS, ENLACES, UBICACIÓN) */
+/* ####################################################### */
+
+.blue-bg-section {
+    background-color: #0c4d9a;
+    color: #fff;
+    padding: 40px 0;
+    /* 5. CORRECCIÓN DE ESPACIADO: Más margen entre la sección blanca y la azul */
+    margin-top: 50px; 
+}
+
+/* 6. Corregir el ancho del contenido dentro de la sección azul */
+.section-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 1.8em;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.section-title i {
+    margin-right: 10px;
+    font-size: 1em;
+}
+
+.section-divider {
+    border: none;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.3);
+    margin: 0 auto 30px auto;
+    width: 300px;
+}
+
+/* --- Contacto --- */
+.contact-section {
+    text-align: center;
+    font-size: 1em;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+.contact-info, .schedule-info {
+    display: inline-block;
+    text-align: center;
+    padding: 0 40px;
+}
+
+.contact-info p, .schedule-info p {
+    margin-bottom: 0px;
+}
+
+.contact-icon {
+    font-size: 1.4em;
+    margin-right: 5px;
+    vertical-align: middle;
+}
+
+.tel-line {
+    margin-top: 15px !important;
+}
+
+.whatsapp-schedule, .whatsapp-note {
+    margin-top: 15px !important;
+    font-weight: bold;
+}
+
+.whatsapp-note i {
+    color: #25d366; 
+    font-size: 1.4em;
+    margin-right: 5px;
+}
+
+/* --- Servicios y Enlaces Rápidos (Mismo estilo de botones) --- */
+.services-section, .quick-links-section {
+    text-align: center;
+    padding-top: 20px;
+    margin-bottom: 40px;
+}
+
+.services-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+.service-button {
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 12px 20px;
+    margin: 8px 0;
+    text-decoration: none;
+    font-size: 1.1em;
+    width: 350px;
+    max-width: 80%;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.service-button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* --- Ubicación (Más Cerca de Ti) --- */
+.location-section {
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+
+.location-details p {
+    margin-bottom: 5px;
+    font-size: 0.9em;
+    line-height: 1.4;
+}
+
+/* --- Pie de Página (Footer) --- */
+.main-footer {
+    background-color: #171d31; 
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 0.8em;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-content p {
+    margin-bottom: 5px;
+}
+
+.footer-content i {
+    margin-right: 5px;
+}
